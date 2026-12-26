@@ -1,19 +1,9 @@
 # Desafio do Conhecimento
 
-Jogo educacional de perguntas e respostas para sala de aula.
+A ideia nasceu de uma conversa sobre programas de perguntas e respostas: e se a turma pudesse jogar, mas com perguntas cadastradas pelos professores e explicação depois de cada resposta?
 
-## Regras
-- 15 níveis, de R$ 1 mil a R$ 1 milhão fictício.
-- Acertar avança.
-- Parar mantém o prêmio do último nível concluído.
-- Errar perde tudo.
-- Ajudas: pular 3 vezes, eliminar duas erradas, cartas, universitários e plateia.
-- Toda pergunta tem explicação básica após a resposta.
+O protótipo tem 15 níveis, prêmios fictícios e ajudas como pular a pergunta, eliminar alternativas, cartas, universitários e plateia. Quem para mantém o prêmio do nível anterior. Quem erra perde tudo. É duro, mas foi a regra que escolhi para deixar a decisão de continuar mais interessante.
 
-## Como jogar o protótipo
-Abra `index.html` no navegador.
+Para testar, abra o `index.html` no navegador.
 
-## Próximos passos
-- Cadastro de perguntas por professores.
-- Banco de dados SQLite e depois PostgreSQL.
-- Turmas, estatísticas e importação por CSV.
+O próximo passo é permitir o cadastro de perguntas por disciplina, ano e dificuldade. Também quero guardar as partidas num banco de dados, começando pelo SQLite.
